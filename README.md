@@ -112,5 +112,16 @@ Use one method or combine them.
 ### User guide
 [User guide](UserGuide.md)
 
+### What's new in this version
+- Fixed: some screens stayed in English after choosing Traditional Chinese.
+- Fixed: "Follow system" showed English on phones set to Chinese.
+- Fixed: the four buttons at the bottom of the main screen had different heights and sizes, and their text was cut off or wrapped.
+- Fixed: the colour palette and arrow styles were cut off on small screens.
+- Fixed: the floating arrow did not show the distance.
+- Fixed: some buttons and text were hard to read in dark mode.
+- Changed: settings tabs are now General, Bluetooth, NTAG and Google.
+- Changed: "Background location" and "Battery optimisation" moved to a new "Permissions & battery" card on the General tab.
+- Changed: shorter English wording, so buttons no longer wrap.
+
 ### Contact
 https://caffee.gamer.free/
