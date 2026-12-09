@@ -2,7 +2,7 @@
 
 **[中文](#中文) · [English](#english)**
 
-<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.49）
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.50）
 
 ---
 
