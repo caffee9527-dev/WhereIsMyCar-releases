@@ -29,7 +29,7 @@ Use one automatic method or combine them; saving it yourself always works.
 ## 3. NFC sticker (NTAG)
 - Any NTAG213/215/216 sticker works. Use an "on-metal" sticker if it goes on metal.
 - Stick it where your phone easily reaches it when you get out: the centre console, the door panel, next to the cup holder; on a scooter, near the dashboard.
-- **Settings → NTAG**: "Set up NTAG" writes and registers a new sticker, "Update NTAG" rewrites one, "Remove NTAG" erases it or just unregisters it.
+- **Settings → NTAG**: "Set up NTAG" writes and registers a new sticker, "Update NTAG" rewrites one, "Remove NTAG" erases it ("Erase") or just unlinks it ("Unlink") if the sticker is lost.
 - **How to use**: after parking, with the screen on and unlocked, tap the back of the phone on the sticker. A short vibration means it is saving; two short vibrations mean the location was found.
 
 ## 4. Car Bluetooth
@@ -48,7 +48,7 @@ Any device that keeps sending Bluetooth Low Energy signals works: an iBeacon, a 
 
 When you walk away from the car, the app notices the signal getting weak and saves the spot where you were **last next to the car**, not where you noticed you had left.
 
-**Calibrate** (recommended once): Settings → Bluetooth → "Calibrate". Stand next to the car for 10 s, walk about 5 m away within 5 s, then stand still for 10 s. The app suggests three values; tap "Apply all three".
+**Calibrate** (recommended once): Settings → Bluetooth → "Calibrate". Stand next to the car for 10 s, walk about 5 m away within 5 s, then stand still for 10 s. The app suggests three values; tap "Apply all".
 
 **Test beacon signal** shows the live signal and the same decision the app makes in the background.
 
@@ -62,13 +62,22 @@ When you walk away from the car, the app notices the signal getting weak and sav
 - **History**: tap a record and confirm to find the car using that record.
 - **Stop finding**: the "End" button, long-press the floating arrow, the notification, or just reach the car. It stops by itself after you stay next to the car for a few seconds (10 s by default).
 
-## 7. Other settings
+## 7. Waypoints (entrance, restroom, water…)
+Besides your car, you can save other places you want to find again, such as a park entrance, a restroom, a water source, a campsite or a viewpoint. Waypoints are kept separately and **never replace your parking spot**.
+
+- **Add**: tap the **flag button** at the bottom right of the main screen (opposite the "P" on the left). Pick a category (Entrance, Restroom, Water, Campsite, Viewpoint, Other), add a name if you like, and tap "Save". Your current location is saved. You can also long-press the app icon and choose "Add waypoint".
+- **View and go**: History → "Waypoints" tab. Tap a waypoint and choose "Go". The same guidance as finding your car leads you there: arrow, screen flashes, beeps, vibration, floating arrow and G navigation. The waypoint's name is shown at the top, and guidance stops by itself when you arrive.
+- **Edit or delete**: tap a waypoint and choose "Edit" to change its category or name, or "Delete" to remove it. Long-press a waypoint to edit it directly.
+- **Works offline**: the arrow only needs GPS, so it still leads the way in the mountains or anywhere without signal.
+- Up to 99 waypoints are kept.
+
+## 8. Other settings
 - **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
 - **Bluetooth**: settings at a glance, car Bluetooth, beacon, calibration and the three departure values.
 - **NTAG**: sticker settings.
 - **Google**: optional Google Maps key, if you want to see a map inside the app. Without a key, the arrow and distance are shown instead.
 
-## 8. Troubleshooting
+## 9. Troubleshooting
 - **Tapping the sticker does nothing**: the screen must be on and unlocked, and NFC turned on. The NFC area is usually on the upper back of the phone.
 - **A Bluetooth-saved spot has no location**: background location is probably not set to "Allow all the time", or battery saving is still on. Some phone brands also need the app set to "Allow auto-start" or "No background restrictions".
 - **The beacon saves too late**: raise the departure level (e.g. −75 dBm) or shorten the weak-signal time.

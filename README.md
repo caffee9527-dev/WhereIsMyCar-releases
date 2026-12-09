@@ -2,7 +2,7 @@
 
 **[中文](#中文) · [English](#english)**
 
-<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.50）
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.63）
 
 ---
 
@@ -17,6 +17,7 @@
 - **離開程式也能找**：切到其他程式或 Google 地圖時，畫面上會有浮動箭頭和距離。
 - **知道在哪一層**：有氣壓計的手機會顯示車子在你上方或下方幾層。
 - **到車旁自動結束**，不用自己關。
+- **記錄點**：入口、廁所、水源、營地等地方也能記下來，之後用同樣的箭頭帶你回去，沒網路也能用。
 - 停車紀錄（1–99 筆）、兩套配色與深淺色、中文／英文介面。
 - 免費、無廣告。
 
@@ -38,11 +39,18 @@
 <img src="demo/find_zh.gif" width="300"> 
 
 [觀看影片（MP4）](demo/find_zh.mp4)
+### 記錄點示範
+
+記下森林公園入口，逛完再用箭頭帶你走回入口。
+
+<img src="demo/waypoint_zh.gif" width="300">
+
+[觀看影片（MP4）](demo/waypoint_zh.mp4)
 ### 畫面
-| 主畫面 | 停車紀錄 | 設定 | 藍芽設定 |
-|---|---|---|---|
-| ![](screenshots/zh_light_main.png) | ![](screenshots/zh_light_history.png) | ![](screenshots/zh_light_settings.png) | ![](screenshots/zh_light_bluetooth.png) |
-| ![](screenshots/zh_dark_main.png) | ![](screenshots/zh_dark_history.png) | ![](screenshots/zh_dark_settings.png) | ![](screenshots/zh_dark_bluetooth.png) |
+| 尋車 | 前往記錄點 | 記錄點 | 停車紀錄 | 設定 |
+|---|---|---|---|---|
+| ![](screenshots/zh_light_main.png) | ![](screenshots/zh_light_waypoint.png) | ![](screenshots/zh_light_waypoints.png) | ![](screenshots/zh_light_history.png) | ![](screenshots/zh_light_settings.png) |
+| ![](screenshots/zh_dark_main.png) | ![](screenshots/zh_dark_waypoint.png) | ![](screenshots/zh_dark_waypoints.png) | ![](screenshots/zh_dark_history.png) | ![](screenshots/zh_dark_settings.png) |
 
 ### 安裝
 1. 用手機打開上方的下載連結。
@@ -53,15 +61,9 @@
 [使用說明](使用說明.md)（[English](UserGuide.md)）
 
 ### 本版更新
-- 修正：選「繁體中文」時，部分畫面仍顯示英文。
-- 修正：設定「跟隨系統」時，中文手機卻顯示英文。
-- 修正：主畫面下方四顆按鈕高低、大小不一致，文字被截掉或換行。
-- 修正：小螢幕上調色盤與箭頭樣式被切掉。
-- 修正：浮動箭頭下方沒有顯示距離。
-- 修正：深色模式下部分按鈕與文字不清楚。
-- 調整：設定頁分頁改為「一般／藍芽／NTAG／Google」。
-- 調整：「背景定位」和「關閉電池最佳化」移到「一般」的「權限與耗電」區塊。
-- 調整：英文介面用語更精簡，按鈕不再換行。
+- 新增：**記錄點**。主畫面右下角的旗子按鈕可以把入口、廁所、水源、營地、景點等位置記下來，不會蓋掉車子的位置。
+- 新增：「紀錄」頁多了「記錄點」分頁，可以導航、編輯、刪除記錄點。導航和尋車一樣有箭頭、閃動、聲音、震動和浮動箭頭，到了會自動結束。
+- 新增：長按程式圖示多了「新增記錄點」捷徑。
 
 ### 聯絡
 https://caffee.gamer.free/
@@ -79,6 +81,7 @@ Never wander around a parking lot again. Your phone remembers where you parked, 
 - **Works outside the app:** a floating arrow with the distance stays on screen while you use other apps or Google Maps.
 - **Knows the floor:** on phones with a barometer it tells you how many floors above or below you the car is.
 - **Stops by itself** once you reach the car.
+- **Waypoints:** save places like an entrance, restroom, water source or campsite, and the same arrow leads you back. Works offline.
 - Parking history (1–99 records), two colour themes with light and dark modes, English and Traditional Chinese.
 - Free, no ads.
 
@@ -100,11 +103,18 @@ Use one automatic method or combine them; saving it yourself always works.
 <img src="demo/find_en.gif" width="300">
 
 [Watch the video (MP4)](demo/find_en.mp4)
+### Waypoint demo
+
+Save a park entrance, wander off, then let the arrow lead you back.
+
+<img src="demo/waypoint_en.gif" width="300">
+
+[Watch the video (MP4)](demo/waypoint_en.mp4)
 ### Screenshots
-| Main screen | History | Settings | Bluetooth |
-|---|---|---|---|
-| ![](screenshots/en_light_main.png) | ![](screenshots/en_light_history.png) | ![](screenshots/en_light_settings.png) | ![](screenshots/en_light_bluetooth.png) |
-| ![](screenshots/en_dark_main.png) | ![](screenshots/en_dark_history.png) | ![](screenshots/en_dark_settings.png) | ![](screenshots/en_dark_bluetooth.png) |
+| Finding your car | Going to a waypoint | Waypoints | History | Settings |
+|---|---|---|---|---|
+| ![](screenshots/en_light_main.png) | ![](screenshots/en_light_waypoint.png) | ![](screenshots/en_light_waypoints.png) | ![](screenshots/en_light_history.png) | ![](screenshots/en_light_settings.png) |
+| ![](screenshots/en_dark_main.png) | ![](screenshots/en_dark_waypoint.png) | ![](screenshots/en_dark_waypoints.png) | ![](screenshots/en_dark_history.png) | ![](screenshots/en_dark_settings.png) |
 
 ### Install
 1. Open the download link above on your phone.
@@ -115,15 +125,9 @@ Use one automatic method or combine them; saving it yourself always works.
 [User guide](UserGuide.md) ([中文](使用說明.md))
 
 ### What's new in this version
-- Fixed: some screens stayed in English after choosing Traditional Chinese.
-- Fixed: "Follow system" showed English on phones set to Chinese.
-- Fixed: the four buttons at the bottom of the main screen had different heights and sizes, and their text was cut off or wrapped.
-- Fixed: the colour palette and arrow styles were cut off on small screens.
-- Fixed: the floating arrow did not show the distance.
-- Fixed: some buttons and text were hard to read in dark mode.
-- Changed: settings tabs are now General, Bluetooth, NTAG and Google.
-- Changed: "Background location" and "Battery optimisation" moved to a new "Permissions & battery" card on the General tab.
-- Changed: shorter English wording, so buttons no longer wrap.
+- New: **Waypoints.** The flag button at the bottom right of the main screen saves places like an entrance, restroom, water source, campsite or viewpoint, without replacing your parking spot.
+- New: a "Waypoints" tab on the History screen, where you can go to, edit or delete waypoints. Guidance works just like finding your car (arrow, flashes, beeps, vibration and floating arrow) and stops by itself when you arrive.
+- New: an "Add waypoint" shortcut when you long-press the app icon.
 
 ### Contact
 https://caffee.gamer.free/
