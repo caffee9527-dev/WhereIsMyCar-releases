@@ -2,7 +2,7 @@
 
 **[中文](#中文) · [English](#english)**
 
-<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.48）
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.49）
 
 ---
 
@@ -19,6 +19,19 @@
 - **到車旁自動結束**，不用自己關。
 - 停車紀錄（1–99 筆）、兩套配色與深淺色、中文／英文介面。
 - 免費、無廣告。
+
+### 哪種方式適合你的車
+
+| 交通工具 | 推薦方式 |
+|---|---|
+| 腳踏車、機車 | **NFC 貼紙**：貼在龍頭或儀表板旁，停好車用手機碰一下就記好了，最簡單。 |
+| 汽車 | **車用藍牙**：熄火、藍牙一斷線就自動記錄，完全不用動手。 |
+| 汽車、有車廂的機車 | **低功耗藍牙信標**：在車內或車廂放一個會發出藍牙廣播的小裝置，下車走遠就自動記錄。 |
+
+**舊裝置也能當信標：** 不用另外買，家裡退役的藍牙手環、小米溫濕度計這類藍牙感應器，放進車裡就能用。
+
+三種方式可以只開一種，也可以同時開。
+
 
 ### 畫面
 | 主畫面 | 停車紀錄 | 設定 | 藍芽設定 |
@@ -63,6 +76,19 @@ Never wander around a parking lot again. Your phone remembers where you parked, 
 - **Stops by itself** once you reach the car.
 - Parking history (1–99 records), two colour themes with light and dark modes, English and Traditional Chinese.
 - Free, no ads.
+
+### Which method suits your vehicle
+
+| Vehicle | Best method |
+|---|---|
+| Bicycle, scooter | **NFC sticker**: stick it near the handlebar or dashboard and tap it with your phone when you park. The simplest option. |
+| Car | **Car Bluetooth**: the spot is saved the moment you switch off and Bluetooth disconnects, hands-free. |
+| Car, scooter with under-seat storage | **Bluetooth beacon**: leave a small device that sends a Bluetooth Low Energy signal in the car or storage box, and the spot is saved when you walk away. |
+
+**Reuse old gadgets as a beacon:** no need to buy anything. A retired fitness band or a Bluetooth sensor such as a Xiaomi thermometer works fine left in the vehicle.
+
+Use one method or combine them.
+
 
 ### Screenshots
 | Main screen | History | Settings | Bluetooth |

@@ -2,6 +2,18 @@
 
 Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
 
+## Which method suits your vehicle
+
+| Vehicle | Best method |
+|---|---|
+| Bicycle, scooter | **NFC sticker**: stick it near the handlebar or dashboard and tap it with your phone when you park. The simplest option. |
+| Car | **Car Bluetooth**: the spot is saved the moment you switch off and Bluetooth disconnects, hands-free. |
+| Car, scooter with under-seat storage | **Bluetooth beacon**: leave a small device that sends a Bluetooth Low Energy signal in the car or storage box, and the spot is saved when you walk away. |
+
+**Reuse old gadgets as a beacon:** no need to buy anything. A retired fitness band or a Bluetooth sensor such as a Xiaomi thermometer works fine left in the vehicle.
+
+Use one method or combine them.
+
 ## 1. First start
 1. Open the app and allow **Location (precise)**, **Notifications** and **Nearby devices**.
 2. Open **Settings** and turn on one or more of the ways to save your parking spot. They work independently, and you can turn on all of them.
