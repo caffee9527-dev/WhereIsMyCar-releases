@@ -32,7 +32,11 @@
 
 三種方式可以只開一種，也可以同時開。
 
+### 找車示範
 
+<img src="demo/find_zh.gif" width="300"> 
+
+[觀看影片（MP4）](demo/find_zh.mp4)
 ### 畫面
 | 主畫面 | 停車紀錄 | 設定 | 藍芽設定 |
 |---|---|---|---|
@@ -89,7 +93,11 @@ Never wander around a parking lot again. Your phone remembers where you parked, 
 
 Use one method or combine them.
 
+### Demo
 
+<img src="demo/find_en.gif" width="300">
+
+[Watch the video (MP4)](demo/find_en.mp4)
 ### Screenshots
 | Main screen | History | Settings | Bluetooth |
 |---|---|---|---|
