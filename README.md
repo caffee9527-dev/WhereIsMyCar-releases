@@ -49,7 +49,7 @@
 3. 之後的新版直接覆蓋安裝，設定和紀錄都會保留。
 
 ### 使用手冊
-[使用說明](使用說明.md)
+[使用說明](使用說明.md)（[English](UserGuide.md)）
 
 ### 本版更新
 - 修正：選「繁體中文」時，部分畫面仍顯示英文。
@@ -110,7 +110,7 @@ Use one method or combine them.
 3. Later versions install over the old one; your settings and history are kept.
 
 ### User guide
-[User guide](UserGuide.md)
+[User guide](UserGuide.md) ([中文](使用說明.md))
 
 ### What's new in this version
 - Fixed: some screens stayed in English after choosing Traditional Chinese.

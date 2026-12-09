@@ -1,5 +1,7 @@
 # User guide
 
+**[中文](使用說明.md) · English** ｜ [Home 回首頁](README.md)
+
 Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
 
 ## Which method suits your vehicle
