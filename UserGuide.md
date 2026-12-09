@@ -1,0 +1,63 @@
+# User guide
+
+Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
+
+## 1. First start
+1. Open the app and allow **Location (precise)**, **Notifications** and **Nearby devices**.
+2. Open **Settings** and turn on one or more of the ways to save your parking spot. They work independently, and you can turn on all of them.
+3. If several of them fire for the same parking, only one record is kept within 3 minutes.
+
+## 2. Save your spot by hand
+- **"P" button** at the bottom left of the main screen: confirm, and your current location is saved as the parking spot.
+- **Long-press the app icon → "Park now"**: saves the spot in the background without opening the app. You can drag this shortcut to your home screen.
+
+## 3. NFC sticker (NTAG)
+- Any NTAG213/215/216 sticker works. Use an "on-metal" sticker if it goes on metal.
+- Stick it where your phone easily reaches it when you get out: the centre console, the door panel, next to the cup holder; on a scooter, near the dashboard.
+- **Settings → NTAG**: "Set up NTAG" writes and registers a new sticker, "Update NTAG" rewrites one, "Remove NTAG" erases it or just unregisters it.
+- **How to use**: after parking, with the screen on and unlocked, tap the back of the phone on the sticker. A short vibration means it is saving; two short vibrations mean the location was found.
+
+## 4. Car Bluetooth
+1. Pair your phone with the car (or helmet headset) in the phone's Bluetooth settings.
+2. **Settings → Bluetooth** → turn on "Save when car BT disconnects" → "Choose paired device".
+3. **Settings → General → Permissions & battery**: tap "Allow background location" and choose **Allow all the time**, then "Turn off battery saving".
+
+The spot is saved the moment the car is switched off, even with the phone screen off.
+
+## 5. Bluetooth beacon (e.g. a Xiaomi thermometer)
+Any device that keeps sending Bluetooth Low Energy signals works: an iBeacon, a Xiaomi thermometer (LYWSD03MMC), an old tracker.
+
+1. Leave the device in the car, near the driver's seat.
+2. **Settings → Bluetooth → Scan BLE devices**, holding the phone near it. The strongest one at the top is usually yours.
+3. Allow background location and turn off battery saving, as above.
+
+When you walk away from the car, the app notices the signal getting weak and saves the spot where you were **last next to the car**, not where you noticed you had left.
+
+**Calibrate** (recommended once): Settings → Bluetooth → "Calibrate". Stand next to the car for 10 s, walk about 5 m away within 5 s, then stand still for 10 s. The app suggests three values; tap "Apply all three".
+
+**Test beacon signal** shows the live signal and the same decision the app makes in the background.
+
+## 6. Finding your car
+- Open the app: it shows the last parking spot, with the date and time at the top.
+- **Arrow**: points to your car. Keep the phone flat for an accurate direction.
+- **Flashing, beeps and vibration** get faster and stronger as you get closer.
+- **Floor**: on phones with a barometer, it shows how many floors above or below you the car is.
+- **Outside the app** (home screen, other apps, Google Maps): a floating arrow with the distance stays on screen. Drag it to move it, tap it to return, long-press it to stop.
+- **G**: opens walking navigation in Google Maps.
+- **History**: tap a record and confirm to find the car using that record.
+- **Stop finding**: the "End" button, long-press the floating arrow, the notification, or just reach the car. It stops by itself after you stay next to the car for a few seconds (10 s by default).
+
+## 7. Other settings
+- **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
+- **Bluetooth**: settings at a glance, car Bluetooth, beacon, calibration and the three departure values.
+- **NTAG**: sticker settings.
+- **Google**: optional Google Maps key, if you want to see a map inside the app. Without a key, the arrow and distance are shown instead.
+
+## 8. Troubleshooting
+- **Tapping the sticker does nothing**: the screen must be on and unlocked, and NFC turned on. The NFC area is usually on the upper back of the phone.
+- **A Bluetooth-saved spot has no location**: background location is probably not set to "Allow all the time", or battery saving is still on. Some phone brands also need the app set to "Allow auto-start" or "No background restrictions".
+- **The beacon saves too late**: raise the departure level (e.g. −75 dBm) or shorten the weak-signal time.
+- **The beacon saves while you are still parked**: lower the level (e.g. −85 dBm) or lengthen the times.
+- **Underground car parks**: GPS doesn't work underground. Save the spot before driving down if you can; the floor information still works.
+
+Contact: https://caffee.gamer.free/

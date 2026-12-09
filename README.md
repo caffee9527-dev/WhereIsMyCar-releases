@@ -1,27 +1,40 @@
-# 我的車在哪 Where's My Car
+# 我的車在哪 · Where's My Car
 
-停車時自動記錄位置，找車時用箭頭、閃光、聲音和震動帶你回到車旁。
+**[中文](#中文) · [English](#english)**
 
-## 下載
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.48）
 
-**[下載最新版 APK](https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk)**（版本 0.1.48）
+---
 
-第一次安裝需要在手機允許「安裝不明來源的應用程式」。之後的新版可以直接覆蓋安裝，設定和紀錄都會保留。
+## 中文
 
-## 畫面
+再也不用在停車場繞圈找車。停好車時手機自動記住位置，找車時箭頭帶路，越靠近閃得越快、震得越強。
 
+### 特色
+- **自動記錄停車位置**：手機碰一下 NFC 貼紙、車用藍牙斷線，或離開車上的藍牙信標（例如小米溫度計），就會在背景記下位置，不用打開程式。
+- **也能手動記錄**：主畫面按「P」，或長按程式圖示選「立即停車」。
+- **箭頭帶路**：大箭頭指向車子，螢幕閃動、提示音和震動會隨距離越來越強。
+- **離開程式也能找**：切到其他程式或 Google 地圖時，畫面上會有浮動箭頭和距離。
+- **知道在哪一層**：有氣壓計的手機會顯示車子在你上方或下方幾層。
+- **到車旁自動結束**，不用自己關。
+- 停車紀錄（1–99 筆）、兩套配色與深淺色、中文／英文介面。
+- 免費、無廣告。
+
+### 畫面
 | 主畫面 | 停車紀錄 | 設定 | 藍芽設定 |
 |---|---|---|---|
 | ![](screenshots/zh_light_main.png) | ![](screenshots/zh_light_history.png) | ![](screenshots/zh_light_settings.png) | ![](screenshots/zh_light_bluetooth.png) |
 | ![](screenshots/zh_dark_main.png) | ![](screenshots/zh_dark_history.png) | ![](screenshots/zh_dark_settings.png) | ![](screenshots/zh_dark_bluetooth.png) |
-| ![](screenshots/en_light_main.png) | ![](screenshots/en_light_history.png) | ![](screenshots/en_light_settings.png) | ![](screenshots/en_light_bluetooth.png) |
 
-## 使用手冊
+### 安裝
+1. 用手機打開上方的下載連結。
+2. 第一次安裝時，依手機提示允許「安裝不明來源的應用程式」。
+3. 之後的新版直接覆蓋安裝，設定和紀錄都會保留。
 
-請看 [使用說明](使用說明.md)。
+### 使用手冊
+[使用說明](使用說明.md)
 
-## 本版更新
-
+### 本版更新
 - 修正：選「繁體中文」時，部分畫面仍顯示英文。
 - 修正：設定「跟隨系統」時，中文手機卻顯示英文。
 - 修正：主畫面下方四顆按鈕高低、大小不一致，文字被截掉或換行。
@@ -31,3 +44,39 @@
 - 調整：設定頁分頁改為「一般／藍芽／NTAG／Google」。
 - 調整：「背景定位」和「關閉電池最佳化」移到「一般」的「權限與耗電」區塊。
 - 調整：英文介面用語更精簡，按鈕不再換行。
+
+### 聯絡
+https://caffee.gamer.free/
+
+---
+
+## English
+
+Never wander around a parking lot again. Your phone remembers where you parked, and a flashing arrow leads you back to your car, flashing and vibrating faster as you get closer.
+
+### Features
+- **Saves your spot automatically:** tap an NFC sticker, turn off the car (car Bluetooth disconnects), or walk away from a Bluetooth beacon left in the car (e.g. a Xiaomi thermometer). It works in the background, without opening the app.
+- **Or save it yourself:** press "P" on the main screen, or long-press the app icon and choose "Park now".
+- **Arrow guidance:** a large arrow points to your car. Screen flashes, beeps and vibration get stronger as you get closer.
+- **Works outside the app:** a floating arrow with the distance stays on screen while you use other apps or Google Maps.
+- **Knows the floor:** on phones with a barometer it tells you how many floors above or below you the car is.
+- **Stops by itself** once you reach the car.
+- Parking history (1–99 records), two colour themes with light and dark modes, English and Traditional Chinese.
+- Free, no ads.
+
+### Screenshots
+| Main screen | History | Settings | Bluetooth |
+|---|---|---|---|
+| ![](screenshots/en_light_main.png) | ![](screenshots/en_light_history.png) | ![](screenshots/en_light_settings.png) | ![](screenshots/en_light_bluetooth.png) |
+| ![](screenshots/en_dark_main.png) | ![](screenshots/en_dark_history.png) | ![](screenshots/en_dark_settings.png) | ![](screenshots/en_dark_bluetooth.png) |
+
+### Install
+1. Open the download link above on your phone.
+2. The first time, allow "Install unknown apps" when your phone asks.
+3. Later versions install over the old one; your settings and history are kept.
+
+### User guide
+[User guide](UserGuide.md)
+
+### Contact
+https://caffee.gamer.free/
