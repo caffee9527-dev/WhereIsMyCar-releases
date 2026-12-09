@@ -4,7 +4,7 @@
 
 ## 下載
 
-**[下載最新版 APK](https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk)**（版本 0.1.46）
+**[下載最新版 APK](https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk)**（版本 0.1.48）
 
 第一次安裝需要在手機允許「安裝不明來源的應用程式」。之後的新版可以直接覆蓋安裝，設定和紀錄都會保留。
 
