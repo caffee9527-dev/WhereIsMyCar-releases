@@ -2,7 +2,7 @@
 
 **[中文](#中文) · [English](#english)**
 
-<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.63）
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.65）
 
 ---
 
@@ -61,6 +61,7 @@
 [使用說明](使用說明.md)（[English](UserGuide.md)）
 
 ### 本版更新
+- 新增：**自動尋車開關**（設定 →「一般」）。關閉後打開程式只待機，不閃、不響、不震，從「紀錄」選一筆或按「G」才開始尋車。
 - 新增：**記錄點**。主畫面右下角的旗子按鈕可以把入口、廁所、水源、營地、景點等位置記下來，不會蓋掉車子的位置。
 - 新增：「紀錄」頁多了「記錄點」分頁，可以導航、編輯、刪除記錄點。導航和尋車一樣有箭頭、閃動、聲音、震動和浮動箭頭，到了會自動結束。
 - 新增：長按程式圖示多了「新增記錄點」捷徑。
@@ -125,6 +126,7 @@ Save a park entrance, wander off, then let the arrow lead you back.
 [User guide](UserGuide.md) ([中文](使用說明.md))
 
 ### What's new in this version
+- New: an **auto find switch** (Settings → General). Turn it off and the app stands by when opened, with no flashing, beeps or vibration, until you pick a record under History or press G.
 - New: **Waypoints.** The flag button at the bottom right of the main screen saves places like an entrance, restroom, water source, campsite or viewpoint, without replacing your parking spot.
 - New: a "Waypoints" tab on the History screen, where you can go to, edit or delete waypoints. Guidance works just like finding your car (arrow, flashes, beeps, vibration and floating arrow) and stops by itself when you arrive.
 - New: an "Add waypoint" shortcut when you long-press the app icon.

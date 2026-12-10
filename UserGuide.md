@@ -2,6 +2,11 @@
 
 **[中文](使用說明.md) · English** ｜ [Home 回首頁](README.md)
 
+- Created: 2026-12-09 11:52:33 +08:00
+- Last updated: 2026-12-10 11:56:28 +08:00
+- Status: current
+- Applies to: base commit 760ed2e (with the auto-find switch)
+
 Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
 
 ## Which method suits your vehicle
@@ -54,6 +59,7 @@ When you walk away from the car, the app notices the signal getting weak and sav
 
 ## 6. Finding your car
 - Open the app: it shows the last parking spot, with the date and time at the top.
+- **Auto find** (Settings → General → "Start finding when the app opens", on by default): turn it off and the app just stands by when opened. No flashing, beeps or vibration, and no floating arrow when you leave, which is handy when you only want to save a water source or an entrance. Finding starts when you pick a parking record or waypoint under History and confirm, or press **G** to navigate to the last parking spot. It keeps going if you switch to another app and come back, and returns to standby after it ends. Changing the switch takes effect the next time you open the app.
 - **Arrow**: points to your car. Keep the phone flat for an accurate direction.
 - **Flashing, beeps and vibration** get faster and stronger as you get closer.
 - **Floor**: on phones with a barometer, it shows how many floors above or below you the car is.
@@ -72,7 +78,7 @@ Besides your car, you can save other places you want to find again, such as a pa
 - Up to 99 waypoints are kept.
 
 ## 8. Other settings
-- **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
+- **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), auto find, finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
 - **Bluetooth**: settings at a glance, car Bluetooth, beacon, calibration and the three departure values.
 - **NTAG**: sticker settings.
 - **Google**: optional Google Maps key, if you want to see a map inside the app. Without a key, the arrow and distance are shown instead.
