@@ -3,9 +3,9 @@
 **[中文](使用說明.md) · English** ｜ [Home 回首頁](README.md)
 
 - Created: 2026-12-09 11:52:33 +08:00
-- Last updated: 2026-12-10 11:56:28 +08:00
+- Last updated: 2026-12-12 20:32:30 +08:00
 - Status: current
-- Applies to: base commit 760ed2e (with the auto-find switch)
+- Applies to: base commit c1b5f55 (with the auto-find switch, the same-spot option and saving records as waypoints)
 
 Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
 
@@ -60,6 +60,7 @@ When you walk away from the car, the app notices the signal getting weak and sav
 ## 6. Finding your car
 - Open the app: it shows the last parking spot, with the date and time at the top.
 - **Auto find** (Settings → General → "Start finding when the app opens", on by default): turn it off and the app just stands by when opened. No flashing, beeps or vibration, and no floating arrow when you leave, which is handy when you only want to save a water source or an entrance. Finding starts when you pick a parking record or waypoint under History and confirm, or press **G** to navigate to the last parking spot. It keeps going if you switch to another app and come back, and returns to standby after it ends. Changing the switch takes effect the next time you open the app.
+- **Same spot found automatically** (Settings → General → Parking history): when NTAG, car Bluetooth or the BLE beacon finds a position within 30 m of the previous record, choose "Update time & place" (the new record replaces it), "Keep the earlier one" (the new record is dropped) or "Add a new one" (default). This is applied when recording finishes, so History may briefly show both. The P button and the "Park now" shortcut always add a record, and so does a detection where either record has no position. Only the horizontal position is compared, so different floors of the same place count as the same spot.
 - **Arrow**: points to your car. Keep the phone flat for an accurate direction.
 - **Flashing, beeps and vibration** get faster and stronger as you get closer.
 - **Floor**: on phones with a barometer, it shows how many floors above or below you the car is.
@@ -74,11 +75,12 @@ Besides your car, you can save other places you want to find again, such as a pa
 - **Add**: tap the **flag button** at the bottom right of the main screen (opposite the "P" on the left). Pick a category (Entrance, Restroom, Water, Campsite, Viewpoint, Other), add a name if you like, and tap "Save". Your current location is saved. You can also long-press the app icon and choose "Add waypoint".
 - **View and go**: History → "Waypoints" tab. Tap a waypoint and choose "Go". The same guidance as finding your car leads you there: arrow, screen flashes, beeps, vibration, floating arrow and G navigation. The waypoint's name is shown at the top, and guidance stops by itself when you arrive.
 - **Edit or delete**: tap a waypoint and choose "Edit" to change its category or name, or "Delete" to remove it. Long-press a waypoint to edit it directly.
+- **Save a parking record as a waypoint**: History → parking tab, tap a record → "Details" → "Save as waypoint", pick a category, type a name and tap "Save". The location is copied and the parking record stays. Records without a location don't have this button.
 - **Works offline**: the arrow only needs GPS, so it still leads the way in the mountains or anywhere without signal.
 - Up to 99 waypoints are kept.
 
 ## 8. Other settings
-- **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), auto find, finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
+- **General**: colour theme (Blue-Grey or Milk Tea, light or dark), language, permissions & battery, records to keep (1–99), same-spot handling, auto find, finding alerts (beep, beep in silent mode, volume, vibration, floating arrow), arrow style and colour, auto-stop at the car.
 - **Bluetooth**: settings at a glance, car Bluetooth, beacon, calibration and the three departure values.
 - **NTAG**: sticker settings.
 - **Google**: optional Google Maps key, if you want to see a map inside the app. Without a key, the arrow and distance are shown instead.
