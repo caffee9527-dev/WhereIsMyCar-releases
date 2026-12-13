@@ -3,9 +3,9 @@
 **[中文](使用說明.md) · English** ｜ [Home 回首頁](README.md)
 
 - Created: 2026-12-09 11:52:33 +08:00
-- Last updated: 2026-12-12 20:32:30 +08:00
+- Last updated: 2026-12-13 10:07:17 +08:00
 - Status: current
-- Applies to: base commit c1b5f55 (with the auto-find switch, the same-spot option and saving records as waypoints)
+- Applies to: base commit 6bb5c5a (with the auto-find switch, the adjustable same-spot distance, and saving records as waypoints)
 
 Language: Settings → General → Language lets you choose System, 繁體中文 or English. All screens switch right away.
 
@@ -60,7 +60,7 @@ When you walk away from the car, the app notices the signal getting weak and sav
 ## 6. Finding your car
 - Open the app: it shows the last parking spot, with the date and time at the top.
 - **Auto find** (Settings → General → "Start finding when the app opens", on by default): turn it off and the app just stands by when opened. No flashing, beeps or vibration, and no floating arrow when you leave, which is handy when you only want to save a water source or an entrance. Finding starts when you pick a parking record or waypoint under History and confirm, or press **G** to navigate to the last parking spot. It keeps going if you switch to another app and come back, and returns to standby after it ends. Changing the switch takes effect the next time you open the app.
-- **Same spot found automatically** (Settings → General → Parking history): when NTAG, car Bluetooth or the BLE beacon finds a position within 30 m of the previous record, choose "Update time & place" (the new record replaces it), "Keep the earlier one" (the new record is dropped) or "Add a new one" (default). This is applied when recording finishes, so History may briefly show both. The P button and the "Park now" shortcut always add a record, and so does a detection where either record has no position. Only the horizontal position is compared, so different floors of the same place count as the same spot.
+- **Same spot found automatically** (Settings → General → Parking history): when NTAG, car Bluetooth or the BLE beacon finds a position within the chosen distance (10–200 m, default 30) of the previous record, choose "Update time & place" (the new record replaces it), "Keep the earlier one" (the new record is dropped) or "Add a new one" (default). This is applied when recording finishes, so History may briefly show both. The P button and the "Park now" shortcut always add a record, and so does a detection where either record has no position. Only the horizontal position is compared, so different floors of the same place count as the same spot.
 - **Arrow**: points to your car. Keep the phone flat for an accurate direction.
 - **Flashing, beeps and vibration** get faster and stronger as you get closer.
 - **Floor**: on phones with a barometer, it shows how many floors above or below you the car is.

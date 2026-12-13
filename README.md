@@ -2,7 +2,7 @@
 
 **[中文](#中文) · [English](#english)**
 
-<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.68）
+<a href="https://github.com/caffee9527-dev/WhereIsMyCar-releases/releases/latest/download/WhereIsMyCar.apk"><b>⬇ 下載最新版 APK ／ Download the latest APK</b></a>（版本 Version 0.1.71）
 
 ---
 
@@ -61,8 +61,9 @@
 [使用說明](使用說明.md)（[English](UserGuide.md)）
 
 ### 本版更新
+- 調整：**同一地點的距離可以自己調**（10–200 公尺，預設 30）。
 - 新增：停車紀錄的「細節」可以**存成記錄點**，輸入名稱後出現在「記錄點」分頁，原紀錄保留。
-- 新增：**同一地點處理方式**（設定 →「一般」→「停車紀錄」）。自動偵測到和上次相同的位置（30 公尺內）時，可選更新時間及位置、保留前次，或新增一筆（預設）。
+- 新增：**同一地點處理方式**（設定 →「一般」→「停車紀錄」）。自動偵測到和上次相同的位置（設定的距離內）時，可選更新時間及位置、保留前次，或新增一筆（預設）。
 - 新增：**自動尋車開關**（設定 →「一般」）。關閉後打開程式只待機，不閃、不響、不震，從「紀錄」選一筆或按「G」才開始尋車。
 - 新增：**記錄點**。主畫面右下角的旗子按鈕可以把入口、廁所、水源、營地、景點等位置記下來，不會蓋掉車子的位置。
 - 新增：「紀錄」頁多了「記錄點」分頁，可以導航、編輯、刪除記錄點。導航和尋車一樣有箭頭、閃動、聲音、震動和浮動箭頭，到了會自動結束。
@@ -128,8 +129,9 @@ Save a park entrance, wander off, then let the arrow lead you back.
 [User guide](UserGuide.md) ([中文](使用說明.md))
 
 ### What's new in this version
+- Changed: the **same-spot distance is adjustable** (10–200 m, default 30).
 - New: **save a parking record as a waypoint** from its details, with a name of your own. The parking record stays.
-- New: a **same-spot option** (Settings → General → Parking history). When auto detection finds the previous spot again (within 30 m), choose to update its time and place, keep the earlier one, or add a new record (default).
+- New: a **same-spot option** (Settings → General → Parking history). When auto detection finds the previous spot again (within the chosen distance), choose to update its time and place, keep the earlier one, or add a new record (default).
 - New: an **auto find switch** (Settings → General). Turn it off and the app stands by when opened, with no flashing, beeps or vibration, until you pick a record under History or press G.
 - New: **Waypoints.** The flag button at the bottom right of the main screen saves places like an entrance, restroom, water source, campsite or viewpoint, without replacing your parking spot.
 - New: a "Waypoints" tab on the History screen, where you can go to, edit or delete waypoints. Guidance works just like finding your car (arrow, flashes, beeps, vibration and floating arrow) and stops by itself when you arrive.
